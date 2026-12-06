@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle:
+subtitle: Robotic Perception Expert · embodied perception, agentic robotics & Graph-as-Policy
 
 profile:
   align: right
@@ -24,5 +24,6 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I work as Robotic Perception Expert at Neura Robotics. Before joining Neura, I was a Research Scientist in Edge Computing at Siemens AG. Previously, I earned my Ph.D. at the University of Bonn within the [Autonomous Intelligent Systems group](http://ais.uni-bonn.de/), led by [Prof. Dr. Sven Behnke](http://ais.uni-bonn.de/behnke/). I also hold a Master’s in Computer Science from the same institution.
-As a member of [Team NimbRo](https://www.ais.uni-bonn.de/nimbro/MBZIRC/) and [Team NimbRo Picking](https://www.ais.uni-bonn.de/nimbro/Picking/), I have contributed to developing award-winning robots that achieved success in several international competitions. Explore my list of [publications](http://selvamarul.github.io/publications/), [robotics competition history](https://selvamarul.github.io/projects/#robotics/), or [CV](http://selvamarul.github.io/cv/) for more details.
+I work as Robotic Perception Expert at [Neura Robotics](https://www.neura-robotics.com/), on embodied perception and learning for real robots. I am especially interested in agentic robotics and [Graph-as-Policy (GaP)](https://graph-robots.github.io/gap/), and in a real→sim→real pipeline—through [RoboSimStudio](https://robosimstudio.github.io/) and [agentic self-learning](https://graph-robots.github.io/agentic-self-learning/)—to scale variational automation across many manipulation instances, not one-off demos. Before Neura, I was a Research Scientist in Edge Computing at Siemens AG. I earned my Ph.D. and Master's in Computer Science at the University of Bonn in the [Autonomous Intelligent Systems group](http://ais.uni-bonn.de/), led by [Prof. Dr. Sven Behnke](http://ais.uni-bonn.de/behnke/).
+
+My earlier systems work centers on multi-object 6D pose estimation and tracking, synthetic data, and autonomous bin picking. As a member of [Team NimbRo](https://www.ais.uni-bonn.de/nimbro/MBZIRC/) and [Team NimbRo Picking](https://www.ais.uni-bonn.de/nimbro/Picking/), I contributed to award-winning robots in international competitions. See my [publications](http://selvamarul.github.io/publications/), [robotics competition history](https://selvamarul.github.io/projects/#robotics/), or [CV](http://selvamarul.github.io/cv/) for more detail.

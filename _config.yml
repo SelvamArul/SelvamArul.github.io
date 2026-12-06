@@ -9,10 +9,12 @@ last_name: Periyasamy
 #contact_note: >
 #  contact: doktorandarul@gmail.com
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
+  Robotic Perception Expert at Neura Robotics. Embodied perception, agentic robotics,
+  Graph-as-Policy, and real-to-sim-to-real manipulation at scale.
 
 footer_text: >
 
-keywords: jekyll, jekyll-theme, academic-website, portfolio-website # add your own keywords or leave empty
+keywords: robotic perception, embodied AI, graph-as-policy, agentic robotics, 6D pose estimation, bin picking, variational automation, sim2real
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🛠️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
