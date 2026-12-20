@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Robotic Perception Expert · contact-rich manipulation with VLA and RL, and variational automation
+subtitle: Robotic Perception Expert working on contact-rich manipulation with VLA and RL, and on variational automation
 
 profile:
   align: right
@@ -24,6 +24,6 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I work as Robotic Perception Expert at [Neura Robotics](https://www.neura-robotics.com/). My work on real robots follows two complementary lines. The first is perception and contact-rich manipulation, using VLAs and sample-efficient reinforcement learning (SERL) as tools, where the instruction, the scene, or the contact behaviour may vary and the robot must interpret the situation before acting. The second is variational automation: well-defined automation tasks that must succeed across many instances in which objects differ in geometry and pose. For that setting, [Graph-as-Policy (GaP)](https://graph-robots.github.io/gap/) is a strong choice, because the task is compiled into an explicit skill graph that can be verified, refined, and executed. These lines meet in agentic robotics. Perception and contact-aware action remain necessary in both, and an agent can select, compose, or revise the method that a given task requires. Before Neura, I was a Research Scientist in Edge Computing at Siemens AG. I earned my Ph.D. and Master's in Computer Science at the University of Bonn in the [Autonomous Intelligent Systems group](http://ais.uni-bonn.de/), led by [Prof. Dr. Sven Behnke](http://ais.uni-bonn.de/behnke/).
+I work as Robotic Perception Expert at [Neura Robotics](https://www.neura-robotics.com/). My work on real robots follows two complementary lines. The first is perception and contact-rich manipulation, using VLAs and sample-efficient reinforcement learning (SERL) as tools, when instruction, scene, or contact may vary. The second is variational automation: well-defined tasks across instances that differ in object geometry and pose. [Graph-as-Policy (GaP)](https://graph-robots.github.io/gap/) compiles each task into an explicit skill graph that can be verified, refined, and executed. These lines meet in agentic robotics. Before Neura, I was a Research Scientist in Edge Computing at Siemens AG. I earned my Ph.D. and Master's in Computer Science at the University of Bonn in the [Autonomous Intelligent Systems group](http://ais.uni-bonn.de/), led by [Prof. Dr. Sven Behnke](http://ais.uni-bonn.de/behnke/).
 
 My earlier systems work centers on multi-object 6D pose estimation and tracking, synthetic data, and autonomous bin picking. As a member of [Team NimbRo](https://www.ais.uni-bonn.de/nimbro/MBZIRC/) and [Team NimbRo Picking](https://www.ais.uni-bonn.de/nimbro/Picking/), I contributed to award-winning robots in international competitions. See my [publications](http://selvamarul.github.io/publications/), [robotics competition history](https://selvamarul.github.io/projects/#robotics/), or [CV](http://selvamarul.github.io/cv/) for more detail.

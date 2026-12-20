@@ -2,14 +2,14 @@ cv:
   name: Arul Selvam Periyasamy
   label: Robotic Perception Expert
   email: arulselvam@proton.me
-  location: Munich, Germany
+  location: Nürtingen, Germany
   image: ""
-  summary: "Robotic Perception Expert with expertise in developing and deploying AI models for robotics and edge applications. Specialized in object detection, 6D pose estimation, AI inference, and low-latency real-time systems. Contributed perception modules to award-winning research robots and possess a proven track record in the complete AI lifecycle—from cloud-based training to edge deployment. Combines deep technical knowledge in computer vision and machine learning with extensive practical experience in robotics and edge AI."
+  summary: "Robotic Perception Expert working on perception and contact-rich manipulation with VLAs and sample-efficient reinforcement learning (SERL), and on variational automation with Graph-as-Policy. These lines meet in agentic robotics. Earlier work includes multi-object 6D pose estimation and tracking, synthetic data, and autonomous bin picking, with perception contributions to award-winning research robots."
 
   address:
-    city: Eching
-    postalCode: 85386
-    region: Bayern
+    city: Nürtingen
+    postalCode: 72622
+    region: Baden-Württemberg
     countryCode: DE
 
   sections:
@@ -106,21 +106,18 @@ cv:
         end_date: 2019-12-30
 
     Skills:
-      - name: Computer Vision
+      - name: Perception and Contact-Rich Manipulation
         icon: fa-solid fa-eye
-        keywords: "Object Detection & Pose Estimation, Semantic Segmentation, Deep learning, large language models (LLMs) & vision-language-action models (VLAs)"
-      - name: Robotics
+        keywords: "VLA models, sample-efficient reinforcement learning (SERL), closed-loop manipulation in MuJoCo, SuperDex, and Newton"
+      - name: Variational Automation and Agentic Robotics
         icon: fa-solid fa-robot
-        keywords: "Navigation, RGB-D Perception, SLAM"
-      - name: Edge & Cloud
-        icon: fa-solid fa-cloud
-        keywords: "Kubernetes, Docker, Confidential Containers"
-      - name: AI Inference
+        keywords: "Graph-as-Policy, real-to-sim-to-real with RoboSimStudio"
+      - name: 3D and Visual Perception
+        icon: fa-solid fa-cube
+        keywords: "6D object pose estimation, multi-object tracking, point clouds, differentiable rendering"
+      - name: Robotics Systems
         icon: fa-solid fa-rocket
-        keywords: "TensorRT, ONNX Runtime, Nvidia Triton Server, vLLM"
-      - name: Real-time Linux
-        icon: fa-brands fa-linux
-        keywords: "Preempt_RT Linux"
+        keywords: "ROS / ROS 2, PyTorch, TensorRT, C++, Python, Docker"
 
     Languages:
       - name: English
