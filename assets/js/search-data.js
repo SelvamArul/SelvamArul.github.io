@@ -124,7 +124,7 @@ ninja.data = [{
         title: 'CV',
         section: 'Socials',
         handler: () => {
-          window.open("/assets/pdf/Resume.pdf", "_blank");
+          window.open("/assets/pdf/Arul-Selvam-Periyasamy.pdf", "_blank");
         },
       },{
         id: 'social-email',
